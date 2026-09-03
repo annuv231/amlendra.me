@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Luckiest+Guy&family=Quicksand:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --palette-primary: #18181b;
+  --palette-on-primary: #ffffff;
+  --palette-secondary: #3f3f46;
+  --palette-on-secondary: #ffffff;
+  --palette-accent: #f6e27a;
+  --palette-on-accent: #18181b;
+  --palette-background: #fafafa;
+  --palette-foreground: #09090b;
+  --palette-card: #ffffff;
+  --palette-card-foreground: #09090b;
+  --palette-muted: #e8ecf0;
+  --palette-muted-foreground: #475569;
+  --palette-border: #e4e4e7;
+  --palette-ring: #18181b;
+  --palette-paw: #f97316;
+  --palette-paw-ink: #9a3412;
+  --palette-cream: #fff7ed;
+  --palette-grid: rgba(24, 24, 27, 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  --palette-primary: #f4efe4;
+  --palette-on-primary: #12110f;
+  --palette-secondary: #c9c2b6;
+  --palette-on-secondary: #12110f;
+  --palette-accent: #f6e27a;
+  --palette-on-accent: #18181b;
+  --palette-background: #12110f;
+  --palette-foreground: #f4efe4;
+  --palette-card: #1c1917;
+  --palette-card-foreground: #f4efe4;
+  --palette-muted: #2a2623;
+  --palette-muted-foreground: #c4b8a8;
+  --palette-border: #3f3a35;
+  --palette-ring: #f6e27a;
+  --palette-paw: #fb923c;
+  --palette-paw-ink: #fdba74;
+  --palette-cream: #231c16;
+  --palette-grid: rgba(244, 239, 228, 0.08);
+  color-scheme: dark;
+}
+
+@theme {
+  --font-display: "Caveat", cursive;
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-count: "Luckiest Guy", "Impact", system-ui, sans-serif;
+
+  --color-primary: var(--palette-primary);
+  --color-on-primary: var(--palette-on-primary);
+  --color-secondary: var(--palette-secondary);
+  --color-on-secondary: var(--palette-on-secondary);
+  --color-accent: var(--palette-accent);
+  --color-on-accent: var(--palette-on-accent);
+  --color-background: var(--palette-background);
+  --color-foreground: var(--palette-foreground);
+  --color-card: var(--palette-card);
+  --color-card-foreground: var(--palette-card-foreground);
+  --color-muted: var(--palette-muted);
+  --color-muted-foreground: var(--palette-muted-foreground);
+  --color-border: var(--palette-border);
+  --color-ring: var(--palette-ring);
+  --color-paw: var(--palette-paw);
+  --color-paw-ink: var(--palette-paw-ink);
+  --color-cream: var(--palette-cream);
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--palette-background);
+  color: var(--palette-foreground);
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--palette-paw);
+  color: #0f172a;
+}
+
+:focus-visible {
+  outline: 3px solid var(--palette-ring);
+  outline-offset: 3px;
+}
+
+.paw-field {
+  background-color: var(--palette-background);
+  background-image:
+    linear-gradient(to right, var(--palette-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--palette-grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.stamp {
+  box-shadow: 8px 8px 0 0 var(--palette-primary);
+}
+
+.stamp-paw {
+  box-shadow: 8px 8px 0 0 var(--palette-paw);
+}
+
+.ink-rule {
+  border-bottom: 3px solid var(--palette-primary);
+}
+
+.paw-toggle {
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.paw-toggle:hover {
+  opacity: 0.85;
+}
