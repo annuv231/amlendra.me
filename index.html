@@ -4,19 +4,63 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amlendra, who likes to build stuff</title>
     <meta
       name="description"
-      content="Amlendra, UiPath platform specialist. Enterprise RPA administration and cloud infrastructure from New Delhi."
+      content="Amlendra builds UiPath RPA platforms, Orchestrator estates, and AWS and Azure cloud infrastructure from New Delhi. Portfolio of a UiPath infrastructure engineer who likes to build stuff."
     />
-    <title>Amlendra, UiPath Platform Specialist</title>
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1"
+    />
+    <link rel="canonical" href="https://amlendra.me/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://amlendra.me/" />
+    <meta property="og:site_name" content="amlendra.me" />
+    <meta property="og:title" content="Amlendra, who likes to build stuff" />
+    <meta
+      property="og:description"
+      content="UiPath platform specialist in New Delhi. Orchestrator, robots, AWS, Azure, and the ops work that keeps automation running."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Amlendra, who likes to build stuff" />
+    <meta
+      name="twitter:description"
+      content="UiPath RPA and cloud infrastructure portfolio from New Delhi."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Amlendra",
+        "url": "https://amlendra.me/",
+        "email": "mailto:amlendra231@gmail.com",
+        "jobTitle": "Senior RPA Administrator",
+        "description": "Amlendra likes to build stuff: UiPath Orchestrator estates, RPA platform operations, and AWS and Azure infrastructure.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New Delhi",
+          "addressCountry": "IN"
+        },
+        "sameAs": ["https://www.linkedin.com/in/amlendra"],
+        "knowsAbout": [
+          "UiPath",
+          "UiPath Orchestrator",
+          "RPA",
+          "AWS",
+          "Microsoft Azure",
+          "PowerShell",
+          "Python"
+        ]
+      }
+    </script>
     <script>
       (function () {
         try {
-          var stored = localStorage.getItem("theme");
-          var dark =
-            stored === "dark" ||
-            (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches);
-          if (dark) document.documentElement.classList.add("dark");
+          if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark");
+          }
         } catch (e) {}
       })();
     </script>

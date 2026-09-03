@@ -242,9 +242,12 @@ export default function App() {
               <h1 className="text-[clamp(3.2rem,10vw,7.5rem)] leading-[0.85] font-bold tracking-tight text-primary">
                 Amlendra
               </h1>
+              <p className="mt-3 font-display text-3xl text-paw-ink md:text-4xl">
+                who likes to build stuff
+              </p>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-secondary md:text-xl">
-                UiPath platform specialist. I keep Orchestrator estates on AWS and Azure healthy:
-                upgrades, licensing, governance, and the 2 a.m. escalations that actually close.
+                UiPath platform specialist in New Delhi. I keep Orchestrator estates on AWS and Azure
+                healthy: upgrades, licensing, governance, and the 2 a.m. escalations that actually close.
               </p>
               <ul className="mt-6 flex flex-wrap gap-3 text-sm font-bold text-secondary">
                 <li className="flex items-center gap-2 border-[3px] border-primary bg-card px-3 py-2">
