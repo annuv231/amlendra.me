@@ -207,7 +207,7 @@ export default function App() {
             ))}
           </nav>
           <a
-            href="mailto:amlendra231@gmail.com"
+            href="mailto:hi@amlendra.me"
             className="inline-flex cursor-pointer items-center gap-2 bg-accent px-3 py-2 text-sm font-bold text-on-accent transition-opacity duration-200 hover:opacity-90 md:px-4"
           >
             <EnvelopeSimple size={18} aria-hidden="true" />
@@ -258,10 +258,10 @@ export default function App() {
               </ul>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="mailto:amlendra231@gmail.com"
+                  href="mailto:hi@amlendra.me"
                   className="inline-flex cursor-pointer items-center gap-2 bg-accent px-6 py-3 font-bold text-on-accent transition-opacity duration-200 hover:opacity-90"
                 >
-                  Email amlendra231@gmail.com
+                  Email hi@amlendra.me
                   <ArrowRight size={18} aria-hidden="true" />
                 </a>
                 <a
@@ -508,11 +508,11 @@ export default function App() {
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <a
-                href="mailto:amlendra231@gmail.com"
+                href="mailto:hi@amlendra.me"
                 className="inline-flex cursor-pointer items-center gap-2 bg-accent px-6 py-4 text-lg font-bold text-on-accent transition-opacity duration-200 hover:opacity-90"
               >
                 <EnvelopeSimple size={22} aria-hidden="true" />
-                amlendra231@gmail.com
+                hi@amlendra.me
               </a>
               <a
                 href="https://linkedin.com/in/amlendra"
