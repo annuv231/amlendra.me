@@ -17,6 +17,15 @@
 html {
   scroll-behavior: auto;
   background: var(--color-paper);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -28,7 +37,9 @@ html {
 html,
 body,
 #root {
-  overflow-x: clip;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .vine-layer {
@@ -87,32 +98,37 @@ body,
   top: calc(269 / 428 * 100cqi);
   width: calc(351 / 428 * 100cqi);
   height: calc(351 / 428 * 100cqi);
+  overflow: hidden;
+}
+
+.vine-b-leaf {
+  position: absolute;
+  top: 0;
+  left: 6.17%;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  user-select: none;
 }
 
 .vine-c-wrap {
   position: absolute;
-  left: calc(123 / 428 * 100%);
-  top: calc(559 / 428 * 100cqi);
+  left: calc(138 / 428 * 100%);
+  top: calc(558 / 428 * 100cqi);
   display: flex;
-  width: calc(446 / 428 * 100cqi);
-  height: calc(446 / 428 * 100cqi);
+  width: calc(446.109 / 428 * 100cqi);
+  height: calc(446.109 / 428 * 100cqi);
   align-items: center;
   justify-content: center;
 }
 
 .vine-c {
   position: relative;
-  width: calc(340 / 428 * 100cqi);
-  height: calc(340 / 428 * 100cqi);
+  width: calc(340.392 / 428 * 100cqi);
+  height: calc(340.392 / 428 * 100cqi);
   border-radius: 50%;
   transform: rotate(-22.93deg);
-}
-
-.vine-d {
-  left: calc(109 / 428 * 100%);
-  top: calc(1009 / 428 * 100cqi);
-  width: calc(351 / 428 * 100cqi);
-  height: calc(351 / 428 * 100cqi);
 }
 
 .portrait-img {
@@ -127,6 +143,12 @@ body,
   object-fit: cover;
   user-select: none;
   transform: translateZ(0);
+}
+
+@media (min-width: 768px) {
+  .portrait-img {
+    left: calc(242 / 428 * 100cqi);
+  }
 }
 
 body {

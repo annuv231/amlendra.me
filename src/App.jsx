@@ -10,11 +10,12 @@ function VineTrail() {
   return (
     <div className="vine-trail" aria-hidden="true">
       <img src="/vine.webp" alt="" className="vine vine-a" decoding="async" />
-      <img src="/vine.webp" alt="" className="vine vine-b" decoding="async" />
+      <div className="vine vine-b">
+        <img src="/vine.webp" alt="" className="vine-b-leaf" decoding="async" />
+      </div>
       <div className="vine-c-wrap">
         <img src="/vine.webp" alt="" className="vine vine-c" decoding="async" />
       </div>
-      <img src="/vine.webp" alt="" className="vine vine-d" decoding="async" />
     </div>
   );
 }
@@ -37,7 +38,7 @@ export default function App() {
         Skip to content
       </a>
 
-      <div className="relative min-h-svh w-full">
+      <div className="relative w-full overflow-hidden">
         <div className="vine-layer">
           <div className="vine-artboard">
             <VineTrail />
@@ -52,7 +53,7 @@ export default function App() {
             decoding="async"
           />
 
-          <main id="content" className="relative z-[15] px-[4.9%] pt-[32%] pb-24">
+          <main id="content" className="relative z-[15] px-[4.9%] pt-[32%] pb-3">
             <header className="max-w-[70%]">
               <h1 className="font-display text-[clamp(2.55rem,11.2cqi,3rem)] leading-none font-semibold">
                 Amlendra
@@ -111,7 +112,7 @@ export default function App() {
               <h2 id="socials-heading" className="text-[20px] font-normal">
                 socials
               </h2>
-              <ul className="mt-5 space-y-4">
+              <ul className="mt-4 space-y-3">
                 {SOCIALS.map(({ name, href, Icon }) => (
                   <li key={name}>
                     <a
