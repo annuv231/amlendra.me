@@ -1,9 +1,10 @@
-import { GithubLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react";
+import { EnvelopeSimple, GithubLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react";
 
 const SOCIALS = [
   { name: "X", href: "https://x.com/amlendraJS", Icon: XLogo },
   { name: "GitHub", href: "https://github.com/annuv231", Icon: GithubLogo },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/amlendra/", Icon: LinkedinLogo },
+  { name: "hi@amlendra.me", href: "mailto:hi@amlendra.me", Icon: EnvelopeSimple, external: false },
 ];
 
 function VineTrail() {
@@ -113,13 +114,12 @@ export default function App() {
                 socials
               </h2>
               <ul className="mt-4 space-y-3">
-                {SOCIALS.map(({ name, href, Icon }) => (
+                {SOCIALS.map(({ name, href, Icon, external = true }) => (
                   <li key={name}>
                     <a
                       href={href}
                       className="flex cursor-pointer items-center gap-3.5 transition-opacity duration-200 hover:opacity-70"
-                      target="_blank"
-                      rel="noreferrer"
+                      {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
                     >
                       <span className="flex size-[41px] shrink-0 items-center justify-center">
                         <Icon size={28} weight="regular" className="text-social" aria-hidden="true" />
