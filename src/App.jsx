@@ -1,5 +1,18 @@
 import { EnvelopeSimple, GithubLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react";
 
+const PROJECTS = [
+  {
+    name: "ChessPolgar",
+    href: "https://chesspolgar.pages.dev/",
+    description: "Practice chess opening lines and puzzles for free",
+  },
+  {
+    name: "AstroArts",
+    href: "https://astrofarts.in/",
+    description: "Online collaborative drawing games for friends",
+  },
+];
+
 const SOCIALS = [
   { name: "X", href: "https://x.com/amlendraJS", Icon: XLogo },
   { name: "GitHub", href: "https://github.com/annuv231", Icon: GithubLogo },
@@ -94,19 +107,25 @@ export default function App() {
               <p id="made-heading" className="text-[13px] text-muted">
                 Things I made when I was bit bored
               </p>
-              <h2 className="mt-1.5">
-                <a
-                  href="https://astrofarts.in/"
-                  className="cursor-pointer text-[16px] font-medium transition-opacity duration-200 hover:opacity-70"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  AstroArts
-                </a>
-              </h2>
-              <p className="mt-1 max-w-[18.4rem] text-[12px] text-muted">
-                Online collaborative drawing games for friends
-              </p>
+              <ul className="mt-1.5 space-y-4">
+                {PROJECTS.map(({ name, href, description }) => (
+                  <li key={name}>
+                    <h2>
+                      <a
+                        href={href}
+                        className="cursor-pointer text-[16px] font-medium transition-opacity duration-200 hover:opacity-70"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {name}
+                      </a>
+                    </h2>
+                    <p className="mt-1 max-w-[18.4rem] text-[12px] text-muted">
+                      {description}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </section>
 
             <section className="mt-8" aria-labelledby="socials-heading">
